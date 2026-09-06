@@ -40,6 +40,7 @@
 
 //Defining an enum 
 enum days{
+    //the values are directly passed to these final constants of the enum class 
     MONDAY("monday",10),
     TUESDAY ("tuesday",20), 
     WEDNESDAY ("wednesday",30), 

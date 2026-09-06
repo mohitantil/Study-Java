@@ -1,9 +1,11 @@
 import java.util.Scanner;
 public class strings1 {
     public static void main(String[] args) {
+        String sr = new String("Babbu");//Using String class
+        System.out.println(sr.hashCode());//Hashcode() function on strings
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter your string: ");
-        String str = sc.nextLine();
+        String str = sc.nextLine();//Reading from buffer of scanner class
         String result = " ";
         for ( int i = 0 ; i <str.length();i++){
             if( str.charAt(i) == 'e' ){
