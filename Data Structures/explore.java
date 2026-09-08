@@ -8,7 +8,7 @@ public class explore {
         }
         System.out.println();
     }
-
+    //writing insertion sort code
     public static void insertionSort(String[] arr) {
         for (int i = 1; i < arr.length; i++) {
             String current = arr[i];
@@ -30,7 +30,7 @@ public class explore {
         int r = sc.nextInt();
         sc.nextLine(); // consume newline
 
-        String[] arr = new String[r];
+        String[] arr = new String[r];//array declaration
 
         for (int i = 0; i < r; i++) {
             System.out.print("Enter string " + (i + 1) + ": ");

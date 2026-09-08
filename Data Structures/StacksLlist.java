@@ -14,9 +14,9 @@ public class StacksLlist {
         public static Node head ;
        // checking if stack is empty 
        public  boolean isEmpty(){
-         return head == null;
+         return head == null;//returns true if the head is null else false
          }
-         public  void push(int data ){
+         public  void push(int data ){//pushing on top of the stack 
             Node newnode = new Node(data);//object
             if( isEmpty() ){//if its empty
             head = newnode ;
@@ -24,7 +24,7 @@ public class StacksLlist {
             }
             newnode.next = head;// newnode will create a node , uska next purane ko point karega 
             // head ab newhead ban jayega
-            head = newnode;
+            head = newnode;//this top of our stack
          }
          public  int pop(){
             // base case :
