@@ -15,7 +15,7 @@ public class binaryTree2{
         
         public static class BinaryTree{
             static int idx = -1;
-            public static Node buildTree(int node[]){
+            public Node buildTree(int node[]){
                 idx++;
               // base case 
               if(node[idx] ==-1){

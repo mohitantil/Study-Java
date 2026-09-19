@@ -3,6 +3,7 @@ public class madam {
         Days d =Days.MONDAY;
         System.out.println(d.get_lower());
         int i = Integer.valueOf(9);
+        System.out.println(i);
 
     }
 }
