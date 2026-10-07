@@ -3,6 +3,7 @@
 
 #include<stdio.h>
 #include<stdlib.h>
+#include<stdbool.h>
 
 //creating structure 
 typedef struct Node Node;
@@ -72,6 +73,19 @@ Node* deleteNode(Node *root , int data){
     }
     return root;
 }
+//Lets search if the value exists in tree 
+bool search(Node * root , int key){
+    if(root == NULL){
+        return false;
+    }
+    if(key<root->data){//left subtree searching 
+     return search(root->leftChild, key);
+    }else if(key == root->data ){
+        return true;
+    }else{
+        return search(root->rightChild , key);
+    }
+}
 //Lets tarverse preorderly
 void preorderTraversal(Node * root){
     if(root == NULL){
@@ -127,6 +141,8 @@ int main(){
     root = deleteNode(root,40);
     printf("\n Inorder traversal:\n");
     inorderTraversal(root);
+    const char* ispresent = search(root,67) ? "true" : "false";
+    printf("\n%s\n",ispresent);
      
     return 0;
 }
