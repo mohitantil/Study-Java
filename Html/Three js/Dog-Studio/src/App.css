@@ -38,6 +38,7 @@ body,
 
 main {
     position: relative;
+    overflow-x: clip;
 }
 
 section {
@@ -299,5 +300,132 @@ main:has(#Section-2 .title-card:hover) #canvas-elem::after {
     .bottom p {
         font-size: x-small;
         color: rgba(160, 168, 220, 0.7);
+    }
+}
+
+@media (max-width: 768px) {
+    section {
+        min-height: 100svh;
+    }
+
+    #Section-1,
+    #Section-2,
+    #Section-3,
+    #Section-4 {
+        margin: 0;
+        padding-inline: 1.25rem;
+    }
+
+    #Section-1 {
+        --gap: 1.5rem;
+
+        nav {
+            padding: 1.5rem 0;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        nav img {
+            width: 130px;
+            height: auto;
+        }
+
+        .nav-elem:nth-child(n + 2) {
+            transform: none;
+            font-size: 0.85rem;
+        }
+    }
+
+    .MiddleDivision,
+    .BottomDivision,
+    #Section-3 .top,
+    #Section-4 .bottom,
+    #Section-4 .bottom .right {
+        flex-direction: column;
+        gap: 1.25rem;
+    }
+
+    .MiddleDivision .left,
+    .BottomDivision .right,
+    #Section-3 .left,
+    #Section-4 .right {
+        width: 100%;
+    }
+
+    .MiddleDivision .right,
+    .BottomDivision .left,
+    #Section-3 .right,
+    #Section-4 .left,
+    .first-line,
+    .Second-line,
+    #Section-4 .bottom::before {
+        display: none;
+    }
+
+    .MiddleDivision .left {
+        justify-content: flex-start;
+        text-align: left;
+        font-size: clamp(1.75rem, 8vw, 2.25rem);
+        margin-top: 1.5rem;
+    }
+
+    .BottomDivision .right {
+        padding: 0;
+        margin-top: 10rem;
+        text-shadow: 0 1px 12px rgba(0, 0, 0, 0.85);
+
+        p p {
+            color: rgba(185, 195, 240, 0.9);
+        }
+    }
+
+    #Section-2 {
+        margin-block: 4rem;
+    }
+
+    .titles .title-card {
+        flex-direction: column;
+        gap: 0.35rem;
+        padding-block: 1.25rem;
+        opacity: 0.85;
+
+        small {
+            flex: none;
+            margin-top: 0;
+            text-align: left;
+        }
+
+        h1 {
+            font-size: clamp(1.75rem, 8vw, 2.5rem);
+        }
+    }
+
+    #Section-3 {
+        z-index: 4;
+        margin-block-start: 4rem;
+        text-shadow: 0 1px 12px rgba(0, 0, 0, 0.85);
+
+        .top h1 {
+            font-size: clamp(2rem, 9vw, 2.75rem);
+            margin-top: 0.75rem;
+        }
+    }
+
+    #Section-4 {
+        min-height: 0;
+        margin-block: 2rem 0;
+        padding-block-end: 5rem;
+        text-shadow: 0 1px 12px rgba(0, 0, 0, 0.85);
+
+        .bottom .right::after {
+            width: min(12rem, 100%);
+            bottom: -1.5rem;
+        }
+
+        .bottom p {
+            font-size: 0.85rem;
+            line-height: 1.5;
+            color: rgba(205, 213, 245, 0.92);
+        }
     }
 }

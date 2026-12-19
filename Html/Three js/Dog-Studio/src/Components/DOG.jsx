@@ -12,8 +12,8 @@ gsap.registerPlugin(useGSAP)
 gsap.registerPlugin(ScrollTrigger)
 const Dog = ({ hoveredTitleId }) => {
 
-  useThree(({ scene, camera, gl }) => {
-    camera.position.z = 0.55//setting camera position for the model
+  useThree(({ scene, camera, gl, size }) => {
+    camera.position.z = size.width < 768 ? 1.15 : 0.55//setting camera position for the model
     gl.toneMapping = THREE.ReinhardToneMapping//For setting tone of colors 
     gl.outputColorSpace = THREE.SRGBColorSpace//type of colors
   })
