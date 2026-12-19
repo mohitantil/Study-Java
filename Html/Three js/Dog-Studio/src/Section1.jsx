@@ -23,9 +23,15 @@ const Section_1 = () => {
         <div className="right">
           <p>
             This Website is a project,<br />
-            I have built to learn THREE.js,<br />
-            Gsap and working with CSS.
+            I have built to learn THREE.js,Gsap and<br/>
+            working with CSS.
+            <p>
+              My goal is to deliver amazing experiences that make<br/>
+              people talk, and build strategic value for brands, tech,<br/>
+              entertainment, arts & culture.
+            </p>
           </p>
+          
         </div>
       </div>
       <div className='first-line'></div>

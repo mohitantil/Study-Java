@@ -3,6 +3,10 @@
 *.iml
 .vscode/
 
+# Node.js and JSON files
+node_modules/
+*.json
+
 # Build outputs & compiled binaries
 *.class
 *.exe
@@ -16,3 +20,4 @@ password.txt
 /Sql/.env
 /Sql/password.txt
 
+/Html/Three js/Dog-Studio/src/assets/GT-Trial-Fonts-2026-11.zip
