@@ -1,22 +1,28 @@
 @import url('https://googleapis.com');
+
 @font-face {
-  font-family: "GT Sectra Display";
-  src: url("/fonts/GT-Sectra-Display-Regular-Trial.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
+    font-family: "GT Sectra Display";
+    src: url("/fonts/GT-Sectra-Display-Regular-Trial.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
 }
-*{
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-html,body,#root{
-  width: 100%;
-  background-color: black;
-  font-family: serif;
+
+html,
+body,
+#root {
+    width: 100%;
+    background-color: black;
+    font-family: serif;
 }
-#canvas-elem::after{
+
+#canvas-elem::after {
     content: "";
     inset: 0;
     position: absolute;
@@ -27,121 +33,143 @@ html,body,#root{
     background-size: cover;
     background-repeat: no-repeat;
     transition: all 0.3s linear;
-     
+
 }
-main{
+
+main {
     position: relative;
 }
-section{
+
+section {
     min-height: 100vh;
     position: relative;
     z-index: 2;
 }
-#Section-1{
-    
-    --gap : 4rem;
+
+#Section-1 {
+
+    --gap: 4rem;
     position: relative;
-    nav{
+
+    nav {
         display: flex;
         justify-content: space-between;
-        padding: 2.5rem 1rem ;
+        padding: 2.5rem 1rem;
     }
-    .nav-elem:nth-child(n + 2){
+
+    .nav-elem:nth-child(n + 2) {
         color: #F5F5F5;
         transform: translateX(-5vw);
     }
-    .nav-elem:nth-child(2) i{
+
+    .nav-elem:nth-child(2) i {
         color: #e58b8b;
     }
 }
-.MiddleDivision{
+
+.MiddleDivision {
     display: flex;
     gap: var(--gap);
-    .left,.right{
+
+    .left,
+    .right {
         width: 50%;
     }
-    .left{
+
+    .left {
         display: flex;
         align-items: center;
         justify-content: end;
-       font-family:"DM Serif Display",Georgia,Serif;
-       font-size: 2.0rem;
-       letter-spacing: -0.02rem;
+        font-family: "DM Serif Display", Georgia, Serif;
+        font-size: 2.0rem;
+        letter-spacing: -0.02rem;
         text-align: right;
         color: #F5F5F5;
-        h1{
+
+        h1 {
             line-height: 0.9;
         }
     }
 }
-.BottomDivision{
+
+.BottomDivision {
     display: flex;
     gap: var(--gap);
-    .left,.right{
+
+    .left,
+    .right {
         width: 50%;
     }
-    .right{
+
+    .right {
         padding-top: 2rem;
         padding-left: 2rem;
         color: ghostwhite;
         display: flex;
         align-items: center;
-    p{
-        p{
-            padding-top: 0.6rem;
-            color: rgb(77, 77, 117);
-            font-size: smaller;
+
+        p {
+            p {
+                padding-top: 0.6rem;
+                color: rgb(77, 77, 117);
+                font-size: smaller;
+            }
         }
-    } 
     }
 }
-.first-line{
+
+.first-line {
     position: absolute;
     background-color: rgba(250, 0, 0, 0.296);
     width: 22rem;
     height: 1px;
-    transform: rotate(42deg) translate(0,-12rem);
-    
+    transform: rotate(42deg) translate(0, -12rem);
+
 }
-.Second-line{
+
+.Second-line {
     position: absolute;
     background-color: rgba(210, 0, 0, 0.196);
     width: 8rem;
     height: 1px;
     transform: rotate(125deg);
-    top:35%;
+    top: 35%;
     right: 18%;
-    
+
 }
 
-#Section-2{
+#Section-2 {
     z-index: auto;
     padding-left: 13rem;
     margin-block: 10rem;
-     
+
 }
-.titles{
+
+.titles {
     color: #F5F5F5;
     display: flex;
     flex-direction: column;
     position: relative;
     z-index: 2;
     padding-block: 2rem;
-    .title-card{
+
+    .title-card {
         display: flex;
         gap: 4rem;
         opacity: 0.2;
         transition: all 0.2s linear;
         cursor: pointer;
         padding-block: 2rem;
-        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-        h1{
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+        h1 {
             font-size: 3.5rem;
             font-weight: 100;
             line-height: 1;
             font-family: inherit;
         }
-        small{
+
+        small {
             flex: 0 0 5.5rem;
             margin-top: 0.6rem;
             font-size: 0.5rem;
@@ -149,15 +177,17 @@ section{
             text-align: right;
         }
     }
-    .title-card:hover{
+
+    .title-card:hover {
         opacity: 1;
     }
 }
 
-main:has(#Section-2 .title-card:hover) #canvas-elem::after{
-   opacity: 0;
+main:has(#Section-2 .title-card:hover) #canvas-elem::after {
+    opacity: 0;
 }
-.images{
+
+.images {
     height: 100%;
     width: 100%;
     position: fixed;
@@ -167,41 +197,49 @@ main:has(#Section-2 .title-card:hover) #canvas-elem::after{
     pointer-events: none;
     background-color: var(--hover-color);
     transition: background-color 0.2s ease;
-    
-    img{
+
+    img {
         height: 100%;
         width: 100%;
         object-fit: cover;
         position: absolute;
         left: 0;
         top: 0;
-        opacity:0;
+        opacity: 0;
         transition: opacity 0.2s ease;
     }
 }
+
 .images img.active {
-  opacity: 1;
+    opacity: 1;
 }
+
 #Section-3,
-#Section-4{
+#Section-4 {
     margin: 12rem;
-    .top,.bottom{
+
+    .top,
+    .bottom {
         display: flex;
         width: 100%;
-        
+
     }
-     .left,.right{
-            width: 50%;
-            gap: 1rem;
-        }
+
+    .left,
+    .right {
+        width: 50%;
+        gap: 1rem;
+    }
 }
-#Section-3{
+
+#Section-3 {
     isolation: isolate;
     z-index: 0;
     min-height: 0;
     margin-block-start: 15rem;
     margin-block-end: 0;
-    .top p{
+
+    .top p {
         color: rgba(187, 194, 229, 0.4);
         opacity: 1;
         font-weight: 100;
@@ -209,20 +247,27 @@ main:has(#Section-2 .title-card:hover) #canvas-elem::after{
         font-size: x-small;
         letter-spacing: 0.3cap;
     }
-    .top h2{
+
+    .top h1 {
         color: #fff;
         font-family: "GT Sectra Display", Georgia, serif;
         font-weight: 100;
         font-style: normal;
+        line-height: 1;
+        font-size: 3rem;
     }
 }
-#Section-4{
+
+#Section-4 {
     z-index: 4;
-    margin-block-start: 0;
-    .bottom{
+    margin-block: 0;
+    padding-block-end: 10rem;
+
+    .bottom {
         position: relative;
     }
-    .bottom::before{
+
+    .bottom::before {
         content: "";
         position: absolute;
         top: 8rem;
@@ -234,11 +279,13 @@ main:has(#Section-2 .title-card:hover) #canvas-elem::after{
         transform-origin: left center;
         pointer-events: none;
     }
-    .bottom .right{
+
+    .bottom .right {
         display: flex;
         position: relative;
     }
-    .bottom .right::after{
+
+    .bottom .right::after {
         content: "";
         position: absolute;
         left: 0;
@@ -248,7 +295,8 @@ main:has(#Section-2 .title-card:hover) #canvas-elem::after{
         background: #ff3b46;
         pointer-events: none;
     }
-    .bottom p{
+
+    .bottom p {
         font-size: x-small;
         color: rgba(160, 168, 220, 0.7);
     }
